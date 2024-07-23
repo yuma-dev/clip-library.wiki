@@ -1,5 +1,3 @@
-# Trimming and Exporting Clips
-
 Clip Library offers quick trimming and exporting features to help you quickly trim and share your clips. 
 This guide will walk you through the process of trimming clips and exporting them in various formats.
 
