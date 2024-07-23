@@ -1,5 +1,3 @@
-# Getting Started with Clip Library
-
 Welcome to Clip Library! This guide will help you get up and running with the application.
 
 ## Setting Up Your First Clip Library
