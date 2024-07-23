@@ -1,5 +1,3 @@
-# Keyboard Shortcuts
-
 Clip Library offers a variety of keyboard shortcuts to enhance your productivity. Here's a complete list of available shortcuts:
 
 ## Global Shortcuts
