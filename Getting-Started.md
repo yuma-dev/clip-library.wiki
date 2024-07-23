@@ -51,6 +51,6 @@ Now that you're familiar with the basics, explore the following to get the most 
 
 - Learn about [tagging and organizing your clips](Tagging-and-Organizing)
 - Discover how to [trim and export clips](Trimming-and-Exporting)
-- Check out all available [keyboard shortcuts](link_to_shortcuts_page)
+- Check out all available [keyboard shortcuts](Keyboard-Shortcuts)
 
 If you encounter any issues, please open a ticket.
