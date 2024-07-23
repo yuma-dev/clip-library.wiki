@@ -51,7 +51,7 @@ Welcome to Clip Library! This guide will help you get up and running with the ap
 
 Now that you're familiar with the basics, explore the following to get the most out of Clip Library:
 
-- Learn about [tagging and organizing your clips](link_to_tagging_guide)
+- Learn about [tagging and organizing your clips](https://github.com/yuma-dev/clip-library/wiki/Tagging-and-Organizing)
 - Discover how to [trim and export clips](link_to_editing_guide)
 - Check out all available [keyboard shortcuts](link_to_shortcuts_page)
 
