@@ -1,5 +1,3 @@
-# Tagging and Organizing Your Clips
-
 Clip Library offers a tagging system to help you organize and quickly find your clips. 
 This guide will walk you through the process of tagging clips and using tags to manage your library.
 
